@@ -1,7 +1,7 @@
 {
-    "name": "lorisleiva/laravel-search-string",
+    "name": "tharow-services/laravel-search-string",
     "type": "library",
-    "description": "Generates database queries based on one unique string using a simple and customizable syntax.",
+    "description": "Updated Replacement for Loris Leiva Library, Generates database queries based on one unique string using a simple and customizable syntax.",
     "license": "MIT",
     "authors": [
         {
